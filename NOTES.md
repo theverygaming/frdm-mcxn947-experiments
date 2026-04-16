@@ -11,7 +11,7 @@
 3. dumping factory firmware
    `sudo blhost -u 0x1FC9,0x014F -j -- read-memory 0x0 2000000 dump.bin`
 4. disassembling factory firmware
-   `arm-none-eabi-objdump -D -b binary -m arm -M force-thumb --adjust-vma=0x08000000 --start-address=0x080002b0 fw-2026-04-14T22\:50.bin > fw.txt`
+   `arm-none-eabi-objdump -D -b binary -m arm -M force-thumb --adjust-vma=0x0 --start-address=0x2b0 fw-2026-04-14T22\:50.bin > fw.txt`
 
 ...
 
